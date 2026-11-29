@@ -1,5 +1,11 @@
 # Export Apple IPA
 
+[View project on my website →](https://jacoballen.ca/en/projects/export-apple-ipa/)
+
+<a href="https://jacoballen.ca/en/projects/export-apple-ipa/"><img src="https://jacoballen.ca/assets/projects/export-apple-ipa/workflow-en.svg" alt="Workflow: Xcode project configuration, build, IPA export and ZIP validation." width="900"></a>
+
+*Workflow diagram.*
+
 Un script simple pour compiler une application iOS depuis un projet Xcode et créer un fichier `.ipa`. Les étapes s’affichent dans le Terminal et les détails sont enregistrés dans un journal.
 
 ## 1. Installer les prérequis
