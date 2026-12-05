@@ -1,5 +1,13 @@
 # Export Apple IPA
 
+## Télécharger la version prête à utiliser
+
+**[Télécharger Export Apple IPA (.zip)](https://github.com/Allen-Jacob/export-apple-ipa/releases/latest/download/Export-Apple-IPA-macOS.zip)** · [Notes de version](https://github.com/Allen-Jacob/export-apple-ipa/releases/tag/v0.1.0)
+
+Décompresse le ZIP. Copie `export.config` vers `export.local.config` et renseigne ton projet Xcode. Lance `bash Exporter-IPA.command` dans Terminal depuis ce dossier. Il faut Xcode complet et un projet iOS qui compile déjà. L’archive contient l’outil d’export, pas une application iOS ni un certificat Apple.
+
+Le fichier `SHA256SUMS.txt` de la release permet de vérifier le téléchargement avec `shasum -a 256 -c SHA256SUMS.txt`. Les archives « Source code » de GitHub restent disponibles pour le développement.
+
 [View project on my website →](https://jacoballen.ca/en/projects/export-apple-ipa/)
 
 <a href="https://jacoballen.ca/en/projects/export-apple-ipa/"><img src="https://jacoballen.ca/assets/projects/export-apple-ipa/workflow-en.svg" alt="Workflow: Xcode project configuration, build, IPA export and ZIP validation." width="900"></a>
